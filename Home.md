@@ -22,7 +22,7 @@
 
 基本就是编译成功了。然后开始跑一下Gem5试试，本人在进行NoC学习，所以调用Gem5内部的NoC仿真器：
 
-`    ../build/NULL/gem5.opt  --debug-flag=RubyNetwork ../configs/example/garnet_synth_traffic.py  \
+`../build/NULL/gem5.opt  --debug-flag=RubyNetwork ../configs/example/garnet_synth_traffic.py  \
         --num-cpus=16 \
         --num-dirs=16 \
         --network=garnet \
