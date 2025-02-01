@@ -19,6 +19,7 @@
 经过等待，如果你的termnal上没有error出现并且显示：
 
 `scons: done building targets`
+
 基本就是编译成功了。然后开始跑一下Gem5试试，本人在进行NoC学习，所以调用Gem5内部的NoC仿真器：
 
 `    ../build/NULL/gem5.opt  --debug-flag=RubyNetwork ../configs/example/garnet_synth_traffic.py  \
@@ -31,7 +32,10 @@
         --synthetic=uniform_random \
         --injectionrate=0.02\
         --inj-vnet=0\ `
+
 如果terminal上显示：
+
 `Exiting @ tick 2000 because Network Tester completed simCycles`
+
 就说明NoC仿真跑起来了。下一节我们开始讲解仿真指令里各个参数。
 
