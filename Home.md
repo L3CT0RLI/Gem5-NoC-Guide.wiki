@@ -39,7 +39,7 @@
         --injectionrate=0.02\
         --inj-vnet=0\ `
 
-如果terminal上显示：
+这是一个对16节点的NoC的流量仿真，如果terminal上显示：
 
 `Exiting @ tick 2000 because Network Tester completed simCycles`
 
