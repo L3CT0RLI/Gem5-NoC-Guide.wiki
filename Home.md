@@ -6,6 +6,7 @@
 安装过程中一定要注意gem5对应版本对特定版本gcc和python的依赖！
 
 安装过程中一定要注意gem5对应版本对特定版本gcc和python的依赖！
+
 本人使用的环境是ubuntu-22.04.5-desktop-amd64虚拟机，使用的gem5版本是gem5-21.2.1.1,亲测可用
 
 首先去gem5官网下载gem5安装包：[https://github.com/gem5/gem5/releases](https://github.com/gem5/gem5/releases)，我是直接在虚拟机里下载的。
